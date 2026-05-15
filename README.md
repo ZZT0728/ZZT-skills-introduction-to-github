@@ -1,5 +1,6 @@
 # Introduction to GitHub
-
+# 我的第一次GitHub提交
+今天我学会了创建分支和提交修改！
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey ZZT0728!
